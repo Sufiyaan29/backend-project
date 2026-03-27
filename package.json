@@ -1,0 +1,19 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "a basic app",
+  "keywords": [
+    "node"
+  ],
+  "license": "ISC",
+  "author": "Sufiyaan Sheikh",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "Start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1"
+  }
+}
